@@ -58,6 +58,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mohit-ksahu/dsa/tree/main/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/mohit-ksahu/dsa/tree/main/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/mohit-ksahu/dsa/tree/main/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/mohit-ksahu/dsa/tree/main/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/mohit-ksahu/dsa/tree/main/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mohit-ksahu/dsa/tree/main/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/mohit-ksahu/dsa/tree/main/0125-valid-palindrome) |
@@ -283,3 +284,7 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/mohit-ksahu/dsa/tree/main/0796-rotate-string) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/mohit-ksahu/dsa/tree/main/0061-rotate-list) |
