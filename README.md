@@ -29,6 +29,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohit-ksahu/dsa/tree/main/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/mohit-ksahu/dsa/tree/main/0169-majority-element) |
 | [0189-rotate-array](https://github.com/mohit-ksahu/dsa/tree/main/0189-rotate-array) |
+| [0198-house-robber](https://github.com/mohit-ksahu/dsa/tree/main/0198-house-robber) |
 | [0204-count-primes](https://github.com/mohit-ksahu/dsa/tree/main/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mohit-ksahu/dsa/tree/main/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/mohit-ksahu/dsa/tree/main/0268-missing-number) |
@@ -106,6 +107,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0070-climbing-stairs](https://github.com/mohit-ksahu/dsa/tree/main/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/mohit-ksahu/dsa/tree/main/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohit-ksahu/dsa/tree/main/0121-best-time-to-buy-and-sell-stock) |
+| [0198-house-robber](https://github.com/mohit-ksahu/dsa/tree/main/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/mohit-ksahu/dsa/tree/main/0410-split-array-largest-sum) |
 ## Divide and Conquer
 |  |
