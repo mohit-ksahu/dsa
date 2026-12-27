@@ -93,6 +93,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohit-ksahu/dsa/tree/main/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mohit-ksahu/dsa/tree/main/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mohit-ksahu/dsa/tree/main/0448-find-all-numbers-disappeared-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/mohit-ksahu/dsa/tree/main/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/mohit-ksahu/dsa/tree/main/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/mohit-ksahu/dsa/tree/main/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/mohit-ksahu/dsa/tree/main/0904-fruit-into-baskets) |
@@ -123,11 +124,13 @@ A collection of solved LeetCode problems indexed by topic.
 | [0242-valid-anagram](https://github.com/mohit-ksahu/dsa/tree/main/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/mohit-ksahu/dsa/tree/main/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mohit-ksahu/dsa/tree/main/0442-find-all-duplicates-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/mohit-ksahu/dsa/tree/main/0451-sort-characters-by-frequency) |
 | [0645-set-mismatch](https://github.com/mohit-ksahu/dsa/tree/main/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mohit-ksahu/dsa/tree/main/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/mohit-ksahu/dsa/tree/main/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohit-ksahu/dsa/tree/main/1781-sum-of-beauty-of-all-substrings) |
 ## Binary Search
 |  |
@@ -212,6 +215,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0205-isomorphic-strings](https://github.com/mohit-ksahu/dsa/tree/main/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/mohit-ksahu/dsa/tree/main/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohit-ksahu/dsa/tree/main/0438-find-all-anagrams-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/mohit-ksahu/dsa/tree/main/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/mohit-ksahu/dsa/tree/main/0520-detect-capital) |
 | [0796-rotate-string](https://github.com/mohit-ksahu/dsa/tree/main/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/mohit-ksahu/dsa/tree/main/1021-remove-outermost-parentheses) |
@@ -288,3 +292,11 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/mohit-ksahu/dsa/tree/main/0061-rotate-list) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/mohit-ksahu/dsa/tree/main/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/mohit-ksahu/dsa/tree/main/0451-sort-characters-by-frequency) |
