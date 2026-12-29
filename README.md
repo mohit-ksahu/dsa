@@ -51,6 +51,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/mohit-ksahu/dsa/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mohit-ksahu/dsa/tree/main/1423-maximum-points-you-can-obtain-from-cards) |
 | [1539-kth-missing-positive-number](https://github.com/mohit-ksahu/dsa/tree/main/1539-kth-missing-positive-number) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/mohit-ksahu/dsa/tree/main/2149-rearrange-array-elements-by-sign) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/mohit-ksahu/dsa/tree/main/2226-maximum-candies-allocated-to-k-children) |
 ## Two Pointers
 |  |
@@ -68,6 +69,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohit-ksahu/dsa/tree/main/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/mohit-ksahu/dsa/tree/main/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mohit-ksahu/dsa/tree/main/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/mohit-ksahu/dsa/tree/main/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
@@ -229,6 +231,7 @@ A collection of solved LeetCode problems indexed by topic.
 | ------- |
 | [0054-spiral-matrix](https://github.com/mohit-ksahu/dsa/tree/main/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/mohit-ksahu/dsa/tree/main/0735-asteroid-collision) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/mohit-ksahu/dsa/tree/main/2149-rearrange-array-elements-by-sign) |
 ## Recursion
 |  |
 | ------- |
