@@ -13,6 +13,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0018-4sum](https://github.com/mohit-ksahu/dsa/tree/main/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mohit-ksahu/dsa/tree/main/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/mohit-ksahu/dsa/tree/main/0031-next-permutation) |
+| [0039-combination-sum](https://github.com/mohit-ksahu/dsa/tree/main/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/mohit-ksahu/dsa/tree/main/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/mohit-ksahu/dsa/tree/main/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/mohit-ksahu/dsa/tree/main/0048-rotate-image) |
@@ -240,6 +241,7 @@ A collection of solved LeetCode problems indexed by topic.
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/mohit-ksahu/dsa/tree/main/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/mohit-ksahu/dsa/tree/main/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/mohit-ksahu/dsa/tree/main/0078-subsets) |
 ## Number Theory
