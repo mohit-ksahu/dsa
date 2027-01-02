@@ -25,6 +25,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0078-subsets](https://github.com/mohit-ksahu/dsa/tree/main/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mohit-ksahu/dsa/tree/main/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/mohit-ksahu/dsa/tree/main/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/mohit-ksahu/dsa/tree/main/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohit-ksahu/dsa/tree/main/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/mohit-ksahu/dsa/tree/main/0136-single-number) |
 | [0162-find-peak-element](https://github.com/mohit-ksahu/dsa/tree/main/0162-find-peak-element) |
@@ -111,6 +112,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0053-maximum-subarray](https://github.com/mohit-ksahu/dsa/tree/main/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/mohit-ksahu/dsa/tree/main/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/mohit-ksahu/dsa/tree/main/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/mohit-ksahu/dsa/tree/main/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohit-ksahu/dsa/tree/main/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/mohit-ksahu/dsa/tree/main/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mohit-ksahu/dsa/tree/main/0213-house-robber-ii) |
